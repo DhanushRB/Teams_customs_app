@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-dotenv
+botbuilder-core
+botbuilder-schema
+botbuilder-integration-aiohttp
